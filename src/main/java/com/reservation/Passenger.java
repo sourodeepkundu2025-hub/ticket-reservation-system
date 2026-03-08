@@ -35,4 +35,8 @@ public class Passenger {
     public void makePayment() {
         System.out.println("Processing payment...");
     }
+
+    Object getName() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
 }
